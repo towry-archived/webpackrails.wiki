@@ -29,6 +29,7 @@ module.exports = {
     ],
   }
 }
+```
 
 In another js file, you can require `_export_assets.erb.js`:
 
