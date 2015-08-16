@@ -49,7 +49,7 @@ For example, your entry file is `component.js` and you have this in `application
 //= require component
 ```
 
-**just rename your `component.js` file to `component.js.erb`. **
+**just rename your `component.js` file to `component.js.erb`.**
 
 ### File changes doesn't apply to the parsed file.
 
