@@ -1,10 +1,27 @@
 ### Embed erb in javascript
 
-I will update this wiki by tomorrow.
+> If you are using `react-rails`, please use the `>= 1.1.0` version. Otherwise, there will be an `asset_path method not defined` error.
 
-#### Note
+You need (erb-loader)[http://github.com/towry/erb-loader] to process js file that contains erb code. for example:
 
-If something wrong, like `method 'asset_path' not defined`, please check if you have use `react-rails` gem. You can use `react-rails` gem, but just don't name your webpack entry file with `components.js`, because that file will be always pass to react rails processor, and wont be processed by erb template.
+```js
+require('erb-loader!./path_to/test.js.erb');
+```
+
+In your webpack config file, please specific the rails root path:
+
+```js
+// file: webpack.config.js
+module.exports = {
+  webpackrails: {
+    root: __dirname  // path to the rails root
+  }
+}
+```
+
+In your `config/application.rb` file, put this: `config.webpackrails.embed_erb = true`.
+
+See the fully [example](https://github.com/towry/webpackrails-example/tree/test_embed_erb).
 
 ### File changes doesn't apply to the parsed file.
 
