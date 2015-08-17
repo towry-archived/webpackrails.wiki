@@ -2,7 +2,7 @@
 
 > If you are using `react-rails`, please use the `>= 1.1.0` version. Otherwise, there will be an `asset_path method not defined` error.
 
-You need (erb-loader)[http://github.com/towry/erb-loader] to process js file that contains erb code. for example:
+You need [erb-loader](http://github.com/towry/erb-loader) to process js file that contains erb code. for example:
 
 ```js
 require('erb-loader!./path_to/test.js.erb');
